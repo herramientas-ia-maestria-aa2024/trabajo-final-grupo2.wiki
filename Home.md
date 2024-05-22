@@ -1,12 +1,15 @@
-Introducción
+# Introducción
 
 
-Marco teórico de las tecnologías/librerías usadas
+# Marco teórico de las tecnologías/librerías usadas
 
-Descripción del dataset usado
 
-Descripción de los pasos realizados en el proyecto (Incluir una breve descripción de las visualizaciones generadas)
 
-Conclusiones
+# Descripción del dataset usado
 
-Bibliografía
+
+# Descripción de los pasos realizados en el proyecto (Incluir una breve descripción de las visualizaciones generadas)
+
+# Conclusiones
+
+# Bibliografía
