@@ -2,6 +2,13 @@
 
 
 # Marco teórico de las tecnologías/librerías usadas
+
+### pandas
+
+
+### matplotlib
+
+
 ### Pygwalker
 
 PyGWalker es una biblioteca de Python diseñada para el análisis exploratorio de datos con visualización, simplifica el flujo de trabajo de análisis de datos y visualización en Jupyter Notebook. Convierte tus dataframes de pandas (y también dataframes de polars) en una interfaz de usuario de tablero de control para la exploración visual.
