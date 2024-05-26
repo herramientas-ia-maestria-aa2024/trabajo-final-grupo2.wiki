@@ -157,7 +157,7 @@ f.- mostrar la trama
 
 Se presenta un tablero donde se puede escoger el tipo de gráfico, y las variables a ser gráficadas.
 
-
+![](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo2/blob/main/Captura%20PygWalker.jpg)
 
 
 
