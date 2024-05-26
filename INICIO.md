@@ -46,28 +46,34 @@ Index(['Unnamed: 0.1', 'Unnamed: 0', 'N', 'county', 'age_group', 'gender',
 
 De estas columnas se prevé que se eliminaran las que no aporten información necesaria para el fin del ejercicio, las cuales son: 'Unnamed: 0.1', 'Unnamed: 0', 'N', 'county', 'age_group', 'cases'
 
-### DATASET 
+### DATASET 'DataPersonasCOVID.sql' 
+El segundo Dataset se encuentra en el archivo 'DataPersonasCOVID.sql'. Este dataset es una base de datos SQLite, contiene información de los pacientes recibidos en consulta.
 
+Contiene 100000 filas y 3 columnas. Las columnas contienen la siguiente información: 'passport', 'age', 'provincia'.
+
+### Unión de los dos Datasets
+
+Se utiliza las columnas 'passport', 'provincia' de ambos datasets para unirlos por medio del metodo .merge 
 
 # Descripción de los pasos realizados en el proyecto (Incluir una breve descripción de las visualizaciones generadas)
 
-Para el presente proyecto se siguen los siguientes pasos:
+Para el presente proyecto se siguieron los siguientes pasos:
 
 ### Conexión a base SQLite
 
-Conectar a la base de datos SQLite en memoria
+1.- Conectar a la base de datos SQLite en memoria
 
-Crear un cursor para ejecutar comandos SQL
+2.- Crear un cursor para ejecutar comandos SQL
 
-Leer el contenido del archivo SQL de MySQL
+3.- Leer el contenido del archivo SQL de MySQL
 
-Ejecutar las instrucciones SQL de MySQL para crear la tabla y cargar los datos
+4.- Ejecutar las instrucciones SQL de MySQL para crear la tabla y cargar los datos
 
-Consulta SQL para seleccionar todos los datos de la tabla "tabla_datos"
+5.- Consulta SQL para seleccionar todos los datos de la tabla "tabla_datos"
 
-Leer los datos de la tabla en un DataFrame de pandas
+6.- Leer los datos de la tabla en un DataFrame de pandas
 
-Cerrar la conexión a la base de datos SQLite
+7.- Cerrar la conexión a la base de datos SQLite
 
 ### Lectura de archivo tipo CSV
 Por medio de la librería panda se crea un dataframe a partir del archivo .CSV
@@ -83,9 +89,9 @@ Se eliminan las columnas que no aportan información relevante para el caso por 
 Más información del método drop()   https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop.html
 
 ### Creación de Funciones
-Función para procesar columnas y categorizar una serie de Estado de Paciente (reverso de One shot)
+Función para procesar columnas y categorizar una serie de Estado de Paciente.
 
-Función para procesar por medio de la fecha de nacimiento la edad y los grupos etarios determinados
+Función para procesar por medio de la fecha de nacimiento, la edad y los grupos etarios determinados
 
 ### Categorizar el Estado del paciente
 Se utiliza la función creada anteriormente, CategorizarEstado(), esta función devuelve una nueva columna al Dataframe llamada StatePErson, con la información clasificada en 3 categorías, Muerto, Recuperado o no Infectado.
@@ -96,7 +102,7 @@ Por medio del método pd.to_datatime(), se extrae el año, el mes, y el día en 
 Se utiliza la función creada anteriormente, CategorizarEdad(), esta función devuelve una nueva columna al Dataframe llamada AgeGroup, con la información clasificada en 4 grupos etarios: joven, adulto joven, adulto y tercera edad.
 
 ### limpieza y verificación
-Se elimina las columnas que no aportan información adicional al análisis, o de las cuales ya se ha extraido información como la fecha de nacimiento, y se verifica si existen valores nulos en el Dataframe or medio del método .isnull()
+Se elimina las columnas que no aportan información adicional al análisis, o de las cuales ya se han extraído información como la fecha de nacimiento, y se verifica si existen valores nulos en el Dataframe or medio del método .isnull()
 
 ### Gráficos con Matplotlib
 
@@ -104,7 +110,7 @@ Primer Gráfico: Barras apiladas de pacientes por provincias, se apilan los paci
 
 1.- Se crea Dataframe independientes por cada categoría
 
-2.- cuenta los valores por cada uno de las categorías y los agrega a cada provincia.
+2.- cuenta los valores por cada una de las categorías y los agrega a cada provincia.
 
 3.- se coloca la leyenda de las categorías
 
@@ -126,6 +132,8 @@ Se sigue la misma metodología que el gráfico anterior, con la diferencia que s
 5.- Crea una figura con un gráfico de barras.
 
 6.- mostrar la trama
+
+### Gráficos con PygWalker
 
 
 
