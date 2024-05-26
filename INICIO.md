@@ -1,5 +1,16 @@
 # 1.- Introducción
 
+Sin contar la era de las tarjetas perforadas y ya entrando a los ordenadores personales, a inicio de los 80's, programar significaba trabajar en lenguaje BASIC, un lenguaje secuencial, el programa se guardaba en cintas magnéticas tipo cassettes, los programas solo podían ser compartidos si se introducían en la misma marca de ordenador.
+
+Con el paso del tiempo, la programación fue evolucionando, los lenguajes de programación fueron simplificando la tarea de programas al incluir cada vez más funciones y librerías precargadas, así mismo la evolución de los dispositivos de almacenamiento permitió colaborar de mejor manera en los grupos de programación.
+
+Hitos importantes en la historia fueron la programación orientada a objetos y el acceso a Internet, estas condiciones permitieron avanzar hasta que actualmente un grupode programadores puede tener una cantidad suficiente de recursos para programar. Entre los recursos se tiene: documentación libre acerca de las herramientas de programación, sitios en la nube (servidor en linea) donde almacenar la codificación y ser compartida (Repositorios), herramientas de programación tanto en la nube como para ser instalada localmente, y por supuesto sitios Web donde se puede programar de manera colaborativa.
+
+Las Herramientas Colaborativas como Google Colab o DeepNote generan un nuevo umbral en la capacidad de programación en línea y de forma grupal. 
+
+Es así, que el presente trabajo es el resultado de tres estudiantes de postgrado, que estando en lugares diferentes del País, logran el análisis de un conjunto de datos, que, aunque siendo un ejercicio básico y con propósito didáctico, no es difícil ver el increíble potencial que estas herramientas colaborativas proveen para generar proyectos de alto nivel científico y económico.
+
+EL presente trabajo demuestra los procedimientos para reunir datos de diferentes fuentes, con diferentes formatos, unirlos, manipularlos, filtrarlos, realizar análisis en fusión del objetivo planteado, elaborar visualizaciones con el fin de hacer análisis visuales de los datos. así como también demuestra el uso de las diferentes herramientas y librerías.
 
 # 2.- Marco teórico de las tecnologías/librerías usadas
 
@@ -136,9 +147,9 @@ e.- Crea una figura con un gráfico de barras.
 f.- mostrar la trama
 
 ### Gráficos con PygWalker
+1.- Se llama a la librería incluyendo el data set a ser gráficado.
 
-
-
+Se presenta un tablero donde se puede escoger el tipo de gráfico, y las variables a ser gráficadas.
 
 
 
