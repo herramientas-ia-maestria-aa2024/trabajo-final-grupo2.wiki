@@ -146,6 +146,12 @@ e.- Crea una figura con un gráfico de barras.
 
 f.- mostrar la trama
 
+![](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo2/blob/main/Captura%20Bokeh.jpg)
+
+
+
+
+
 ### Gráficos con PygWalker
 1.- Se llama a la librería incluyendo el data set a ser gráficado.
 
