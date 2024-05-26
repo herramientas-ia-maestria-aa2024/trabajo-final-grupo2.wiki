@@ -165,11 +165,19 @@ Se presenta un tablero donde se puede escoger el tipo de gráfico, y las variabl
 ![](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo2/blob/main/Captura%20PygWalker.jpg)
 
 
-
-
-
-
-
 # 5.- Conclusiones
 
+Las herramientas colaborativas son una buena opción para trabajar en grupos.
+
+En el caso de Deep Note, posee un gran soporte de documentación a traves de ventanas de ayuda, también cuenta con opciones avanzadas que son pagadas como: mayor capacidad de procesamiento ayuda de inteligencia artificial para codificar entre otras. 
+
+En el caso Google Colab, es más fácil su acceso, los arhivos se almacenan en la cuenta de Google asociada al usuario.
+
+
+
+
 # 6.- Bibliografía
+https://pandas.pydata.org/docs/
+https://matplotlib.org/stable/index.html
+https://pypi.org/project/pygwalker/
+https://pypi.org/project/bokeh/
