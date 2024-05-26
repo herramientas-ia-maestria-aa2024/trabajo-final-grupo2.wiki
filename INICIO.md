@@ -34,7 +34,20 @@ Más información en https://pypi.org/project/bokeh/
 SQLite es una base de datos ligera que no requiere un proceso de servidor separado. A diferencia de la mayoría de las bases de datos SQL, SQLite lee y escribe directamente en archivos de disco ordinarios. Puedes usar SQLite para almacenamiento interno de datos en aplicaciones o como prototipo antes de migrar a bases de datos más grandes como PostgreSQL u Oracle.
 
 # Descripción del dataset usado
-abc
+
+### DATASET "datasetCovid.csv"
+El primer dataset utilizado se encuentra en el archivo "datasetCovid.csv", el cual contiene información de pacientes que fueron ingresados por riesgo de Covid.
+
+Este Dataset contiene 100000 filas y 12 columnas. A continuación se muestran las columnas que se encontraron:
+
+Index(['Unnamed: 0.1', 'Unnamed: 0', 'N', 'county', 'age_group', 'gender',
+       'date', 'cases', 'deaths', 'recovered', 'provincia', 'passport'],
+      dtype='object')
+
+De estas columnas se prevé que se eliminaran las que no aporten información necesaria para el fin del ejercicio, las cuales son: 'Unnamed: 0.1', 'Unnamed: 0', 'N', 'county', 'age_group', 'cases'
+
+### DATASET 
+
 
 # Descripción de los pasos realizados en el proyecto (Incluir una breve descripción de las visualizaciones generadas)
 
