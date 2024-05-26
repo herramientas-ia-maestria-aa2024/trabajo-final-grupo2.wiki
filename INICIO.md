@@ -1,7 +1,7 @@
-# Introducción
+# 1.- Introducción
 
 
-# Marco teórico de las tecnologías/librerías usadas
+# 2.- Marco teórico de las tecnologías/librerías usadas
 
 ### Pandas
 
@@ -33,7 +33,7 @@ Más información en https://pypi.org/project/bokeh/
 
 SQLite es una base de datos ligera que no requiere un proceso de servidor separado. A diferencia de la mayoría de las bases de datos SQL, SQLite lee y escribe directamente en archivos de disco ordinarios. Puedes usar SQLite para almacenamiento interno de datos en aplicaciones o como prototipo antes de migrar a bases de datos más grandes como PostgreSQL u Oracle.
 
-# Descripción del dataset usado
+# 3.- Descripción del dataset usado
 
 ### DATASET "datasetCovid.csv"
 El primer dataset utilizado se encuentra en el archivo "datasetCovid.csv", el cual contiene información de pacientes que fueron ingresados por riesgo de Covid.
@@ -55,25 +55,25 @@ Contiene 100000 filas y 3 columnas. Las columnas contienen la siguiente informac
 
 Se utiliza las columnas 'passport', 'provincia' de ambos datasets para unirlos por medio del metodo .merge 
 
-# Descripción de los pasos realizados en el proyecto (Incluir una breve descripción de las visualizaciones generadas)
+# 4.- Descripción de los pasos realizados en el proyecto (Incluir una breve descripción de las visualizaciones generadas)
 
 Para el presente proyecto se siguieron los siguientes pasos:
 
 ### Conexión a base SQLite
 
-1.- Conectar a la base de datos SQLite en memoria
+a.- Conectar a la base de datos SQLite en memoria
 
-2.- Crear un cursor para ejecutar comandos SQL
+b.- Crear un cursor para ejecutar comandos SQL
 
-3.- Leer el contenido del archivo SQL de MySQL
+c.- Leer el contenido del archivo SQL de MySQL
 
-4.- Ejecutar las instrucciones SQL de MySQL para crear la tabla y cargar los datos
+d.- Ejecutar las instrucciones SQL de MySQL para crear la tabla y cargar los datos
 
-5.- Consulta SQL para seleccionar todos los datos de la tabla "tabla_datos"
+e.- Consulta SQL para seleccionar todos los datos de la tabla "tabla_datos"
 
-6.- Leer los datos de la tabla en un DataFrame de pandas
+f.- Leer los datos de la tabla en un DataFrame de pandas
 
-7.- Cerrar la conexión a la base de datos SQLite
+g.- Cerrar la conexión a la base de datos SQLite
 
 ### Lectura de archivo tipo CSV
 Por medio de la librería panda se crea un dataframe a partir del archivo .CSV
@@ -104,34 +104,36 @@ Se utiliza la función creada anteriormente, CategorizarEdad(), esta función de
 ### limpieza y verificación
 Se elimina las columnas que no aportan información adicional al análisis, o de las cuales ya se han extraído información como la fecha de nacimiento, y se verifica si existen valores nulos en el Dataframe or medio del método .isnull()
 
+# 4.1.- Descripción de las visualizaciones.
+
 ### Gráficos con Matplotlib
 
 Primer Gráfico: Barras apiladas de pacientes por provincias, se apilan los pacientes muertos, recuperados y no infectados.
 
-1.- Se crea Dataframe independientes por cada categoría
+a.- Se crea Dataframe independientes por cada categoría
 
-2.- cuenta los valores por cada una de las categorías y los agrega a cada provincia.
+b.- cuenta los valores por cada una de las categorías y los agrega a cada provincia.
 
-3.- se coloca la leyenda de las categorías
+c.- se coloca la leyenda de las categorías
 
-4.- se muestra el gráfico
+d.- se muestra el gráfico
 
 Segundo Gráfico: Barras apiladas de pacientes por grupo etario, se apilan los pacientes muertos, recuperados y no infectados.
 Se sigue la misma metodología que el gráfico anterior, con la diferencia que se toma los datos de la columna AgeGroup y no de Provincia.
 
 ### Gráficos con Bukeh
 
-1.- Agrupar por año y estado de Persona, y cuente los resultados
+a.- Agrupar por año y estado de Persona, y cuente los resultados
 
-2.- Gire los datos para crear columnas separadas para cada estadoPersona
+b.- Gire los datos para crear columnas separadas para cada estadoPersona
 
-3.- Cree un ColumnDataSource a partir de los datos pivotados
+c.- Cree un ColumnDataSource a partir de los datos pivotados
 
-4.- Cree un objeto Range1d para el argumento x_range
+d.- Cree un objeto Range1d para el argumento x_range
 
-5.- Crea una figura con un gráfico de barras.
+e.- Crea una figura con un gráfico de barras.
 
-6.- mostrar la trama
+f.- mostrar la trama
 
 ### Gráficos con PygWalker
 
@@ -146,6 +148,6 @@ Se sigue la misma metodología que el gráfico anterior, con la diferencia que s
 
 
 
-# Conclusiones
+# 5.- Conclusiones
 
-# Bibliografía
+# 6.- Bibliografía
