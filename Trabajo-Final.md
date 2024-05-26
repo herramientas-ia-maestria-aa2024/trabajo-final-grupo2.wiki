@@ -178,6 +178,9 @@ En el caso Google Colab, es más fácil su acceso, los arhivos se almacenan en l
 
 # 6.- Bibliografía
 https://pandas.pydata.org/docs/
+
 https://matplotlib.org/stable/index.html
+
 https://pypi.org/project/pygwalker/
+
 https://pypi.org/project/bokeh/
