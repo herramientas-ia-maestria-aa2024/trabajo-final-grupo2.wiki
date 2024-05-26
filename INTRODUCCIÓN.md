@@ -132,6 +132,11 @@ d.- se muestra el gráfico
 Segundo Gráfico: Barras apiladas de pacientes por grupo etario, se apilan los pacientes muertos, recuperados y no infectados.
 Se sigue la misma metodología que el gráfico anterior, con la diferencia que se toma los datos de la columna AgeGroup y no de Provincia.
 
+![](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo2/blob/main/captura%20Matplotlib.jpg)
+
+
+
+
 ### Gráficos con Bukeh
 
 a.- Agrupar por año y estado de Persona, y cuente los resultados
