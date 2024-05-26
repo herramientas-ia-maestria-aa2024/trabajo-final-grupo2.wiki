@@ -3,13 +3,13 @@
 
 # Marco teórico de las tecnologías/librerías usadas
 
-### pandas
+### Pandas
 
 Pandas es una biblioteca de Python ampliamente utilizada para el análisis y manipulación de datos. Proporciona estructuras de datos flexibles, como DataFrames y Series, que permiten trabajar con datos tabulares y de series temporales. Además, Pandas ofrece herramientas para limpiar, transformar y visualizar datos
 
 Más información en https://pandas.pydata.org/docs/
 
-### matplotlib
+### Matplotlib
 
 Matplotlib es una biblioteca de Python ampliamente utilizada para crear visualizaciones estáticas, animadas e interactivas. Con Matplotlib, puedes generar gráficos de calidad de publicación, personalizar el estilo visual y el diseño, y exportar a varios formatos de archivo
 
