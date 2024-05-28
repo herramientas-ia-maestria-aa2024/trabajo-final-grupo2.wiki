@@ -158,9 +158,9 @@ f.- mostrar la trama
 
 
 ### Gráficos con PygWalker
-1.- Se llama a la librería incluyendo el data set a ser gráficado.
+1.- Se llama a la librería incluyendo el data set a ser graficado.
 
-Se presenta un tablero donde se puede escoger el tipo de gráfico, y las variables a ser gráficadas.
+Se presenta un tablero donde se puede escoger el tipo de gráfico, y las variables a ser graficadas.
 
 ![](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo2/blob/main/Captura%20PygWalker.jpg)
 
@@ -171,7 +171,15 @@ Las herramientas colaborativas son una buena opción para trabajar en grupos.
 
 En el caso de Deep Note, posee un gran soporte de documentación a traves de ventanas de ayuda, también cuenta con opciones avanzadas que son pagadas como: mayor capacidad de procesamiento ayuda de inteligencia artificial para codificar entre otras. 
 
-En el caso Google Colab, es más fácil su acceso, los arhivos se almacenan en la cuenta de Google asociada al usuario.
+En el caso Google Colab, es más fácil su acceso, los archivos se almacenan en la cuenta de Google asociada al usuario.
+
+La librería PygWalker sobresale por su versatilidad, al proporcionar un cuadro de mando, permite cambiar rápidamente las variables de los ejes. 
+
+La librería MatplotLib destaca sobre todo en la visualización de temas relacionados a matemáticas, ciencias o ingenierias.
+
+La Liberia Pandas se ha posicionado como la librería básica de Python, su funcionalidad para poder manipular y limpiar los datos permiten que su uso se haya generalizado entre los analistas de datos.
+
+
 
 
 
