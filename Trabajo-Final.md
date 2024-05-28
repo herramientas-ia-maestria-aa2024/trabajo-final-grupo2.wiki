@@ -175,9 +175,9 @@ En el caso Google Colab, es más fácil su acceso, los archivos se almacenan en 
 
 La librería PygWalker sobresale por su versatilidad, al proporcionar un cuadro de mando, permite cambiar rápidamente las variables de los ejes. 
 
-La librería MatplotLib destaca sobre todo en la visualización de temas relacionados a matemáticas, ciencias o ingenierias.
+La librería MatplotLib destaca sobre todo en la visualización de temas relacionados a matemáticas, ciencias o ingenierías.
 
-La Liberia Pandas se ha posicionado como la librería básica de Python, su funcionalidad para poder manipular y limpiar los datos permiten que su uso se haya generalizado entre los analistas de datos.
+La Libreria Pandas se ha posicionado como la librería básica de Python, su funcionalidad para poder manipular y limpiar los datos permiten que su uso se haya generalizado entre los analistas de datos.
 
 
 
